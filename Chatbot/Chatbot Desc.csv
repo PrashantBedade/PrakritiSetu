@@ -1,0 +1,31 @@
+Disease,Description
+Apple___Apple_scab,"A fungal disease caused by Venturia inaequalis, leading to dark, scabby lesions on leaves and fruit."
+Apple___Black_rot,"Caused by the fungus Botryosphaeria obtusa, resulting in fruit rot, leaf spots, and cankers."
+Apple___Cedar_apple_rust,"A fungal disease caused by Gymnosporangium juniperi-virginianae, affecting leaves and fruit."
+Apple___healthy,No signs of disease; the plant is in optimal condition.
+Blueberry___healthy,No signs of disease; the plant is in optimal condition.
+Cherry_(including_sour)___Powdery_mildew,"A fungal infection caused by Podosphaera spp., forming white powdery growth on leaves and fruit."
+Cherry_(including_sour)___healthy,No signs of disease; the plant is in optimal condition.
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,"Caused by Cercospora zeae-maydis, leading to rectangular lesions on leaves."
+Corn_(maize)___Common_rust_,"Caused by Puccinia sorghi, characterized by reddish-brown pustules on leaves."
+Corn_(maize)___Northern_Leaf_Blight,"Caused by Exserohilum turcicum, leading to cigar-shaped lesions on leaves."
+Corn_(maize)___healthy,No signs of disease; the plant is in optimal condition.
+Grape___Black_rot,"A fungal disease caused by Guignardia bidwellii, resulting in black lesions on leaves and fruit."
+Grape___Esca_(Black_Measles),"A fungal disease causing leaf striping, fruit rot, and vine decline."
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),"Caused by Pseudopezicula spp., leading to necrotic lesions on leaves."
+Grape___healthy,No signs of disease; the plant is in optimal condition.
+Orange___Haunglongbing_(Citrus_greening),"A bacterial disease caused by Candidatus Liberibacter spp., leading to yellow shoots and fruit drop."
+Peach___Bacterial_spot,"Caused by Xanthomonas campestris, resulting in small, dark lesions on leaves and fruit."
+Peach___healthy,No signs of disease; the plant is in optimal condition.
+"Pepper,_bell___Bacterial_spot","Caused by Xanthomonas campestris, leading to water-soaked spots on leaves and fruit."
+"Pepper,_bell___healthy",No signs of disease; the plant is in optimal condition.
+Potato___Early_blight,"Caused by Alternaria solani, forming dark spots with concentric rings on leaves."
+Potato___Late_blight,"Caused by Phytophthora infestans, leading to large, water-soaked lesions on leaves and stems."
+Potato___healthy,No signs of disease; the plant is in optimal condition.
+Raspberry___healthy,No signs of disease; the plant is in optimal condition.
+Soybean___healthy,No signs of disease; the plant is in optimal condition.
+Squash___Powdery_mildew,"Caused by Podosphaera xanthii, forming white powdery growth on leaves."
+Strawberry___Leaf_scorch,"Caused by Diplocarpon earlianum, leading to dark, irregular spots on leaves."
+Strawberry___healthy,No signs of disease; the plant is in optimal condition.
+Tomato___Bacterial_spot,"Caused by Xanthomonas vesicatoria, resulting in water-soaked spots on leaves and fruit."
+Tomato___Early_blight,"Caused by Alternaria solani, leading to dark spots with concentric rings on leaves."

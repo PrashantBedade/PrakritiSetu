@@ -1,0 +1,82 @@
+import pandas as pd
+import pickle
+from sklearn.model_selection import train_test_split
+from sklearn.svm import SVC
+from sklearn.preprocessing import MultiLabelBinarizer
+
+# File path for symptoms dataset
+symptoms_file = "C:/Users/dell/OneDrive/Desktop/Vishal/Animal Disease Predictor/symptoms_df.csv"
+
+# Load the symptoms dataset
+try:
+    symptoms_df = pd.read_csv(symptoms_file, encoding='ISO-8859-1')  # Handle potential encoding issues
+    required_columns = ['disease', 'symptom 1', 'symptom 2', 'symptom 3', 'symptom 4', 'symptom 5', 'animal name']
+    if not all(col in symptoms_df.columns for col in required_columns):
+        raise ValueError(f"The dataset must contain the following columns: {', '.join(required_columns)}.")
+except Exception as e:
+    raise Exception(f"Error loading symptoms dataset: {e}")
+
+# Combine symptom columns into a list of symptoms for each disease
+symptoms_df['all_symptoms'] = symptoms_df[['symptom 1', 'symptom 2', 'symptom 3', 'symptom 4', 'symptom 5']].apply(
+    lambda row: [symptom.strip().lower() for symptom in row if pd.notna(symptom)], axis=1
+)
+
+# Prepare features and labels for training
+X = symptoms_df['all_symptoms']
+y = symptoms_df['disease']
+
+# Convert symptoms to a binary matrix using MultiLabelBinarizer
+mlb = MultiLabelBinarizer()
+X_transformed = mlb.fit_transform(X)
+
+# Train-test split
+X_train, X_test, y_train, y_test = train_test_split(X_transformed, y, test_size=0.2, random_state=42)
+
+# Train the SVM model
+model = SVC(kernel='linear', probability=True)
+model.fit(X_train, y_train)
+
+# Save the model and MultiLabelBinarizer into a pickle file
+with open('disease_prediction_model.pkl', 'wb') as f:
+    pickle.dump({'model': model, 'mlb': mlb}, f)
+
+# Function to predict disease
+def predict_disease(symptoms):
+    # Load the model and MultiLabelBinarizer from the pickle file
+    with open('disease_prediction_model.pkl', 'rb') as f:
+        data = pickle.load(f)
+
+    model = data['model']
+    mlb = data['mlb']
+
+    # Validate symptoms
+    valid_symptoms = set(mlb.classes_)
+    matched_symptoms = [symptom.strip().lower() for symptom in symptoms if symptom.strip().lower() in valid_symptoms]
+    if not matched_symptoms:
+        raise ValueError("None of the entered symptoms match the dataset. Please enter valid symptoms.")
+
+    # Transform the input symptoms to match the model's format
+    input_data = mlb.transform([matched_symptoms])
+
+    # Predict disease using the trained model
+    predicted_disease = model.predict(input_data)[0]
+
+    # Fetch the associated animal for the predicted disease
+    animal = symptoms_df[symptoms_df['disease'] == predicted_disease]['animal name'].values
+    animal_name = animal[0] if len(animal) > 0 else "Unknown"
+
+    return predicted_disease, animal_name
+
+# Main execution
+if __name__ == "__main__":
+    print("Enter your symptoms (comma-separated):")
+    user_input = input().strip()
+    symptoms = [symptom.strip().lower() for symptom in user_input.split(',')]
+
+    print("\n=============== Predicted Disease =============")
+    try:
+        predicted_disease, animal_name = predict_disease(symptoms)
+        print(f"Predicted Disease: {predicted_disease}")
+        print(f"Animal Affected: {animal_name}")
+    except Exception as e:
+        print(f"Error: {e}")

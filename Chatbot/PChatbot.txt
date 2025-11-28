@@ -1,0 +1,96 @@
+import pandas as pd
+import nltk
+from nltk.corpus import stopwords
+from nltk.tokenize import word_tokenize
+import pickle
+import random
+
+# Ensure required NLTK resources are downloaded
+nltk.download('punkt')
+nltk.download('stopwords')
+
+# Load the plant-specific datasets
+data_path_qa = "C:/Users/dell/OneDrive/Desktop/Vishal/Chatbot/Chatbot QA.csv"
+data_path_desc = "C:/Users/dell/OneDrive/Desktop/Vishal/Chatbot/Chatbot Desc.csv"
+data_qa = pd.read_csv(data_path_qa, encoding='latin1')
+data_desc = pd.read_csv(data_path_desc, encoding='latin1')
+
+# Add source identifiers to distinguish between datasets
+data_qa['Source'] = 'QA'
+data_desc['Source'] = 'Description'
+
+# Combine datasets
+data = pd.concat([data_qa, data_desc], ignore_index=True)
+
+# Preprocess function to clean and standardize text
+def preprocess(text):
+    if isinstance(text, float):  # Check if the input is a float (e.g., NaN values)
+        text = ""  # Convert NaN or invalid data to an empty string
+    stop_words = set(stopwords.words('english'))
+    tokens = word_tokenize(text.lower())  # Tokenize and convert to lowercase
+    filtered_tokens = [word for word in tokens if word.isalnum() and word not in stop_words]
+    return ' '.join(filtered_tokens)
+
+# Apply preprocessing to relevant columns
+data['Processed_Question'] = data['Question'].apply(preprocess) if 'Question' in data.columns else None
+
+# Save the processed data with pickle
+with open('plant_chatbot.pkl', 'wb') as data_file:
+    pickle.dump(data, data_file)
+
+# Function to get the chatbot response
+def chatbot_response(user_input):
+    # Preprocess the user input
+    user_input_processed = preprocess(user_input)
+
+    # Check for a matching question in the dataset
+    question_row = data[(data['Source'] == 'QA') &
+                        (data['Processed_Question'].str.contains(user_input_processed, case=False, na=False))]
+
+    if not question_row.empty:
+        # General question response
+        answer = question_row['Answer'].values[0] if 'Answer' in question_row else "I'm sorry, I couldn't find an answer to that."
+        return f"Chatbot: {answer}"
+
+    # Check for a matching plant description in the dataset
+    description_row = data[(data['Source'] == 'Description') &
+                           (data['Processed_Question'].str.contains(user_input_processed, case=False, na=False))]
+
+    if not description_row.empty:
+        # Plant description response
+        description = description_row['Description'].values[0] if 'Description' in description_row else "I'm sorry, no description is available."
+        return f"Chatbot: {description}"
+
+    # Generic fallback response for unmatched queries
+    generic_responses = [
+        "Chatbot: I'm here to help! Could you provide more details?",
+        "Chatbot: I'm sorry, I couldn't find information on that. Could you try rephrasing?",
+        "Chatbot: How can I assist you further?",
+        "Chatbot: I'm not sure I understand. Could you elaborate?"
+    ]
+    return random.choice(generic_responses)
+
+# Interactive chatbot loop
+def start_chatbot():
+    print("Hello! I'm your Plant Assistant Chatbot. How may I help you?")
+    print("Type 'Exit' to end the chat.")
+
+    while True:
+        user_input = input("You: ")
+        if user_input.lower() == 'exit':
+            print("Chatbot: Goodbye! Take care of your plants!")
+            break
+
+        response = chatbot_response(user_input)
+        print(response)
+
+# Load the processed data if the script is restarted
+try:
+    with open('plant_chatbot.pkl', 'rb') as data_file:
+        data = pickle.load(data_file)
+except FileNotFoundError:
+    print("No processed data found. Please run the preprocessing code first.")
+
+# Start the chatbot
+if __name__ == "__main__":
+    start_chatbot()

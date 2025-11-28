@@ -1,0 +1,151 @@
+,animal name,disease,symptom 1,symptom 2,symptom 3,symptom 4,symptom 5
+0,Cow,Mastitis,Swelling,Fever,Decreased milk,Hard udder,Redness
+1,Cow,Foot and Mouth Disease,Blisters,Fever,Drooling,Lameness,Loss of appetite
+2,Cow,Bovine Tuberculosis,Coughing,Weight loss,Lethargy,Loss of appetite,Diarrhea
+3,Cow,Brucellosis,Fever,Abortion,Swelling,Joint pain,Decreased fertility
+4,Cow,Johne’s Disease,Diarrhea,Weight loss,Lethargy,Poor milk yield,Swelling of abdomen
+5,Cow,Listeriosis,Fever,Abortion,Sepsis,Lethargy,Circling behavior
+6,Cow,Bovine Respiratory Disease,Coughing,Nasal discharge,Fever,Loss of appetite,Lethargy
+7,Cow,Blackleg,Lameness,Fever,Swelling,Sudden death,Abdominal pain
+8,Cow,Anthrax,Fever,Difficulty breathing,Sudden death,Swelling,Bleeding from body openings
+9,Cow,Bluetongue,Fever,Nasal discharge,Swelling of face,Lameness,Decreased milk production
+10,Bull,Brucellosis,Fever,Swelling of joints,Decreased fertility,Abortion,Lethargy
+11,Bull,Bovine Viral Diarrhea,Diarrhea,Fever,Decreased appetite,Coughing,Nasal discharge
+12,Bull,Foot Rot,Limping,Swelling of hooves,Fever,Loss of appetite,Lameness
+13,Bull,Lymphosarcoma,Swelling of lymph nodes,Weight loss,Loss of appetite,Fever,Weakness
+14,Bull,Campylobacteriosis,Diarrhea,Fever,Lethargy,Dehydration,Loss of appetite
+15,Goat,Caprine Arthritis Encephalitis,Stiffness,Swelling of joints,Lameness,Fever,Weight loss
+16,Goat,Foot Rot,Limping,Swelling of hooves,Fever,Loss of appetite,Diarrhea
+17,Goat,Johne's Disease,Weight loss,Diarrhea,Lethargy,Swelling of abdomen,Poor milk production
+18,Goat,Scrapie,Tremors,Loss of coordination,Itching,Weight loss,Death
+19,Goat,Pneumonia,Coughing,Fever,Lethargy,Nasal discharge,Labored breathing
+20,Sheep,Scrapie,Tremors,Loss of coordination,Weight loss,Death,Itching
+21,Sheep,Bluetongue,Fever,Swelling of face,Nasal discharge,Lameness,Mouth ulcers
+22,Sheep,Foot Rot,Limping,Swelling of hooves,Fever,Loss of appetite,Lameness
+23,Sheep,Contagious Ecthyma,Crusty scabs,Lesions around mouth,Swelling,Fever,Loss of appetite
+24,Sheep,Maedi-Visna,Weight loss,Respiratory distress,Lethargy,Fever,Poor milk yield
+25,Sheep,Pneumonia,Coughing,Fever,Nasal discharge,Lethargy,Loss of appetite
+26,Sheep,Caseous Lymphadenitis,Swelling of lymph nodes,Fever,Weight loss,Loss of appetite,Pus discharge
+27,Sheep,Toxoplasmosis,Fever,Abortion,Weight loss,Swollen lymph nodes,Loss of appetite
+28,Sheep,Rift Valley Fever,Fever,Abortion,Swelling of limbs,Lethargy,Diarrhea
+29,Pig,Swine Flu,Fever,Coughing,Loss of appetite,Nasal discharge,Lethargy
+30,Pig,African Swine Fever,High fever,Vomiting,Diarrhea,Cyanosis,Loss of appetite
+31,Pig,Erysipelas,Fever,Swelling of joints,Skin lesions,Lethargy,Loss of appetite
+32,Pig,PRRS (Porcine Reproductive and Respiratory Syndrome),Fever,Coughing,Loss of appetite,Respiratory distress,Abortion
+33,Pig,Actinobacillus Pleuropneumonia,Fever,Coughing,Difficulty breathing,Sudden death,Lethargy
+34,Pig,Leptospirosis,Fever,Diarrhea,Vomiting,Lethargy,Jaundice
+35,Pig,Salmonellosis,Diarrhea,Vomiting,Fever,Dehydration,Lethargy
+36,Pig,TGE (Transmissible Gastroenteritis),Diarrhea,Vomiting,Dehydration,Fever,Weakness
+37,Pig,PRV (Pseudorabies Virus),Fever,Coughing,Loss of appetite,Swelling of head,Lethargy
+38,Horse,Equine Influenza,Fever,Coughing,Nasal discharge,Lethargy,Loss of appetite
+39,Horse,Colic,Abdominal pain,Sweating,Loss of appetite,Restlessness,Diarrhea
+40,Horse,Equine Herpesvirus,Nasal discharge,Fever,Coughing,Lethargy,Loss of appetite
+41,Horse,Strangles,Fever,Nasal discharge,Swollen lymph nodes,Abscesses,Loss of appetite
+42,Horse,Laminitis,Lameness,Pain in hooves,Sweating,Decreased pulse,Reluctance to move
+43,Horse,West Nile Virus,Fever,Lethargy,Ataxia,Swollen limbs,Muscle tremors
+44,Horse,Tetanus,Muscle stiffness,Lockjaw,Sweating,Lethargy,Difficulty moving
+45,Horse,Potomac Horse Fever,Fever,Diarrhea,Lethargy,Colic,Loss of appetite
+46,Horse,Equine Protozoal Myeloencephalitis,Ataxia,Fever,Weakness,Lethargy,Blindness
+47,Chicken,Avian Influenza,Fever,Coughing,Nasal discharge,Swelling,Decreased egg production
+48,Chicken,Marek's Disease,Paralysis,Weight loss,Decreased egg production,Tumors,Lameness
+49,Chicken,Coccidiosis,Diarrhea,Blood in feces,Lethargy,Dehydration,Poor growth
+50,Chicken,Newcastle Disease,Coughing,Nasal discharge,Swelling of neck,Diarrhea,Loss of appetite
+51,Chicken,Fowl Pox,Lesions on skin,Swelling of face,Difficulty breathing,Fever,Decreased egg production
+52,Chicken,Salmonella,Diarrhea,Vomiting,Fever,Lethargy,Dehydration
+53,Chicken,Infectious Bursal Disease,Lethargy,Diarrhea,Swollen bursa,Loss of appetite,Weakness
+54,Rabbit,Rabbit Hemorrhagic Disease,Sudden death,Bleeding,Lethargy,Loss of appetite,Fever
+55,Rabbit,Myxomatosis,Swelling of eyes,Fever,Skin lesions,Loss of appetite,Lethargy
+56,Rabbit,Pasteurellosis,Nasal discharge,Coughing,Lethargy,Loss of appetite,Swelling of lymph nodes
+57,Rabbit,Tularemia,Fever,Swelling of lymph nodes,Lethargy,Loss of appetite,Abscesses
+58,Rabbit,Encephalitozoon Cuniculi,Head tilt,Seizures,Lethargy,Loss of balance,Circling behavior
+59,Buffalo,Foot and Mouth Disease,Fever,Blisters,Drooling,Lameness,Loss of appetite
+60,Buffalo,Trypanosomiasis,Fever,Swelling,Anemia,Weakness,Loss of appetite
+61,Buffalo,Babesiosis,Fever,Anemia,Weight loss,Lethargy,Jaundice
+62,Buffalo,Brucellosis,Fever,Abortion,Swelling of joints,Joint pain,Lethargy
+63,Buffalo,Anthrax,Sudden death,Swelling,Difficulty breathing,Fever,Bleeding from body openings
+64,Donkey,Equine Herpesvirus,Nasal discharge,Fever,Coughing,Lethargy,Loss of appetite
+65,Donkey,Tetanus,Muscle stiffness,Lockjaw,Sweating,Lethargy,Difficulty moving
+66,Donkey,Glanders,Nasal discharge,Swelling of limbs,Fever,Lethargy,Coughing
+67,Donkey,Equine Influenza,Fever,Coughing,Nasal discharge,Lethargy,Loss of appetite
+68,Donkey,Colic,Abdominal pain,Sweating,Loss of appetite,Restlessness,Diarrhea
+69,Cow,Anthrax,Sudden death,Swelling,Difficulty breathing,Fever,Bleeding from body openings
+70,Cow,Bovine Spongiform Encephalopathy (BSE),Behavioral changes,Weight loss,Coordination issues,Tremors,Difficulty walking
+71,Cow,Bovine Leukemia Virus (BLV) Infection,Weight loss,Decreased milk production,Swollen lymph nodes,Lethargy,Anemia
+72,Cow,Bovine Viral Diarrhea (BVD),Diarrhea,Fever,Decreased appetite,Lethargy,Abortion
+73,Cow,Lumpy Skin Disease,Skin nodules,Fever,Swelling of limbs,Lethargy,Decreased milk production
+74,Bull,Bovine Respiratory Disease Complex (BRDC),Coughing,Nasal discharge,Fever,Lethargy,Decreased appetite
+75,Bull,Trichomoniasis,Infertility,Abortion,Vaginal discharge,Lethargy,Decreased libido
+76,Bull,Leptospirosis,Fever,Jaundice,Abortion,Lethargy,Decreased appetite
+77,Bull,Actinobacillus pleuropneumonia (APP),Fever,Coughing,Difficulty breathing,Lethargy,Sudden death
+78,Bull,Haemophilus somnus Infection,Fever,Lethargy,Swelling of joints,Decreased appetite,Abortion
+79,Goat,Caseous Lymphadenitis,Abscesses,Weight loss,Lethargy,Decreased appetite,Swollen lymph nodes
+80,Goat,Caprine Brucellosis,Abortion,Swelling of joints,Decreased milk production,Lethargy,Decreased appetite
+81,Goat,Contagious Caprine Pleuropneumonia (CCPP),Fever,Coughing,Difficulty breathing,Lethargy,Sudden death
+82,Goat,Enterotoxemia (Overeating Disease),Diarrhea,Lethargy,Sudden death,Abdominal pain,Dehydration
+83,Goat,Johne's Disease,Weight loss,Diarrhea,Lethargy,Swollen abdomen,Decreased milk production
+84,Sheep,Bluetongue,Fever,Swelling of face,Nasal discharge,Lameness,Mouth ulcers
+85,Sheep,Border Disease,Abortion,Congenital defects,Weak lambs,Decreased appetite,Lethargy
+86,Sheep,Enzootic Abortion,Abortion,Retained placenta,Lethargy,Decreased appetite,Swollen vulva
+87,Sheep,Haemonchosis (Barber's Pole Worm),Anemia,Weight loss,Lethargy,Pale mucous membranes,Decreased appetite
+88,Sheep,Scrapie,Tremors,Loss of coordination,Itching,Weight loss,Death
+89,Pig,Actinobacillus pleuropneumonia (APP),Fever,Coughing,Difficulty breathing,Lethargy,Sudden death
+90,Pig,African Swine Fever,High fever,Vomiting,Diarrhea,Cyanosis,Loss of appetite
+91,Pig,Classical Swine Fever,High fever,Vomiting,Diarrhea,Cyanosis,Loss of appetite
+92,Pig,Erysipelas,Fever,Swelling of joints,Skin lesions,Lethargy,Loss of appetite
+93,Pig,Porcine Epidemic Diarrhea (PED),Diarrhea,Vomiting,Dehydration,Lethargy,Sudden death
+94,Horse,Equine Infectious Anemia (EIA),Fever,Anemia,Weight loss,Swelling of limbs,Lethargy
+95,Horse,Equine Herpesvirus Myeloencephalopathy (EHM),Ataxia,Fever,Lethargy,Incontinence,Death
+96,Horse,Equine Protozoal Myeloencephalitis (EPM),Ataxia,Muscle wasting,Lethargy,Blindness,Seizures
+97,Horse,Glanders,Nasal discharge,Coughing,Swelling of limbs,Lethargy,Decreased appetite
+98,Horse,Potomac Horse Fever,Fever,Diarrhea,Lethargy,Colic,Loss of appetite
+99,Chicken,Avian Encephalomyelitis,Tremors,Paralysis,Decreased egg production,Lethargy,Sudden death
+100,Chicken,Coccidiosis,Diarrhea,Blood in feces,Lethargy,Dehydration,Poor growth
+101,Chicken,Fowl Cholera,Sudden death,Swelling of head,Nasal discharge,Lethargy,Decreased appetite
+102,Chicken,Infectious Bronchitis,Coughing,Nasal discharge,Decreased egg production,Lethargy,Swollen sinuses
+103,Chicken,Marek's Disease,Paralysis,Weight loss,Decreased egg production,Tumors,Lameness
+104,Rabbit,Pasteurellosis,Nasal discharge,Coughing,Lethargy,Swollen lymph nodes,Abscesses
+105,Rabbit,Rabbit Hemorrhagic Disease (RHD),Sudden death,Bleeding,Lethargy,Loss of appetite,Fever
+106,Rabbit,Myxomatosis,Swelling of eyes,Fever,Skin lesions,Loss of appetite,Lethargy
+107,Rabbit,Encephalitozoonosis,Head tilt,Seizures,Lethargy,Loss of balance,Circling behavior
+108,Rabbit,Tularemia,Fever,Swelling of lymph nodes,Lethargy,Loss of appetite,Abscesses
+109,Buffalo,Foot and Mouth Disease,Fever,Blisters,Drooling,Lameness,Loss of appetite
+110,Buffalo,Bovine Tuberculosis,Coughing,Weight loss,Fever,Swollen lymph nodes,Reduced milk production
+111,Buffalo,Theileriosis,Fever,Anemia,Jaundice,Swelling of limbs,Lethargy
+112,Buffalo,Mastitis,Swelling of udders,Painful udders,Decreased milk yield,Fever,Lethargy
+113,Buffalo,FMD (Foot and Mouth Disease),Blisters,Drooling,Fever,Lameness,Reduced milk production
+114,Buffalo,Babesiosis,Fever,Jaundice,Weakness,Anemia,Swollen limbs
+115,Donkey,Equine Influenza,Coughing,Nasal discharge,Fever,Lethargy,Decreased appetite
+116,Donkey,Colic,Abdominal pain,Bloating,Lack of movement,Sweating,Restlessness
+117,Donkey,Laminitis,Lameness,Increased pulse,Heat in hooves,Abnormal stance,Decreased appetite
+118,Donkey,Tetanus,Muscle stiffness,Spasms,Lockjaw,Difficulty swallowing,Lethargy
+119,Donkey,Strangles,Nasal discharge,Abscesses in neck,Fever,Lethargy,Coughing
+120,Goat,Peste des Petits Ruminants (PPR),Fever,Nasal discharge,Mouth ulcers,Diarrhea,Swollen lymph nodes
+121,Goat,Bluetongue,Fever,Swollen face,Lameness,Decreased appetite,Diarrhea
+122,Goat,Scrapie,Tremors,Loss of coordination,Itching,Weight loss,Aggression
+123,Goat,Foot Rot,Lameness,Swelling of hooves,Foul-smelling discharge,Pain,Fever
+124,Goat,Johne’s Disease,Weight loss,Diarrhea,Lethargy,Swollen abdomen,Decreased milk production
+125,Sheep,Q Fever,Fever,Abortion,Pneumonia,Jaundice,Weakness
+126,Sheep,Bovine Tuberculosis,Coughing,Weight loss,Swollen lymph nodes,Fever,Lethargy
+127,Sheep,Scrapies,Tremors,Loss of coordination,Itching,Weight loss,Death
+128,Sheep,Blue Tongue,Fever,Swollen face,Nasal discharge,Lameness,Poor growth
+129,Sheep,FMD (Foot and Mouth Disease),Blisters,Drooling,Fever,Lameness,Reduced milk production
+130,Horse,West Nile Virus,Fever,Ataxia,Weakness,Loss of coordination,Seizures
+131,Horse,Laminitis,Lameness,Heat in hooves,Abnormal stance,Swelling of hooves,Decreased appetite
+132,Horse,Equine Protozoal Myeloencephalitis,Ataxia,Muscle wasting,Weakness,Seizures,Blindness
+133,Horse,Rhinopneumonitis,Coughing,Nasal discharge,Fever,Lethargy,Decreased appetite
+134,Horse,Equine Influenza,Coughing,Nasal discharge,Fever,Lethargy,Decreased appetite
+135,Pig,Glässer's Disease,Fever,Lethargy,Diarrhea,Coughing,Sudden death
+136,Pig,Porcine Circovirus (PCV2),Weight loss,Diarrhea,Skin lesions,Pneumonia,Lethargy
+137,Pig,Erysipelas,Fever,Swollen joints,Skin lesions,Lethargy,Decreased appetite
+138,Pig,Atrophic Rhinitis,Sneezing,Nasal discharge,Coughing,Decreased appetite,Lethargy
+139,Pig,Trichinosis,Fever,Muscle pain,Swelling of face,Abdominal pain,Diarrhea
+140,Rabbit,Rabbit Viral Haemorrhagic Disease (RVHD),Sudden death,Fever,Bleeding,Lethargy,Loss of appetite
+141,Rabbit,Pasteurellosis,Nasal discharge,Coughing,Abscesses,Lethargy,Swollen lymph nodes
+142,Rabbit,Myxomatosis,Swelling of eyes,Fever,Skin lesions,Loss of appetite,Lethargy
+143,Rabbit,Toxoplasmosis,Fever,Lethargy,Loss of appetite,Abdominal pain,Diarrhea
+144,Rabbit,Encephalitozoonosis,Head tilt,Seizures,Lethargy,Loss of balance,Circling behavior
+145,Chicken,Fowl Pox,Pustules,Lethargy,Poor egg production,Swelling of comb,Fever
+146,Chicken,Marek’s Disease,Paralysis,Weight loss,Poor feathering,Decreased egg production,Tumors
+147,Chicken,Avian Influenza,Coughing,Nasal discharge,Swelling of head,Loss of appetite,Sudden death
+148,Chicken,Newcastle Disease,Respiratory distress,Coughing,Diarrhea,Loss of appetite,Neck twisting
+149,Chicken,Coccidiosis,Diarrhea,Lethargy,Blood in feces,Dehydration,Poor growth
